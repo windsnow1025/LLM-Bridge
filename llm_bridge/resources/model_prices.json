@@ -37,25 +37,13 @@
   },
   {
     "apiType": "OpenAI",
-    "model": "gpt-6.2-astra",
-    "input": 96,
-    "output": 360
+    "model": "gpt-6.3-astra",
+    "input": 32,
+    "output": 120
   },
   {
     "apiType": "OpenAI",
     "model": "gpt-6.2-sol",
-    "input": 24,
-    "output": 90
-  },
-  {
-    "apiType": "OpenAI",
-    "model": "gpt-6-astra",
-    "input": 120,
-    "output": 450
-  },
-  {
-    "apiType": "OpenAI",
-    "model": "gpt-6.1-sol",
     "input": 24,
     "output": 90
   },

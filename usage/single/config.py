@@ -172,7 +172,7 @@ messages = [
 ]
 
 # See /llm_bridge/resources/model_prices.json for available models
-# model = "gpt-6-astra"
+# model = "gpt-6.3-astra"
 # model = "gpt-5.6-luna"
 # model = "gpt-4.1"
 # model = "gpt-audio-1.5"
