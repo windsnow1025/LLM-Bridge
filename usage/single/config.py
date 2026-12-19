@@ -177,6 +177,7 @@ messages = [
 # model = "gpt-4.1"
 # model = "gpt-audio-1.5"
 # model = "gemini-4-carbon"
+# model = "gemini-helium"
 model = "gemini-4-hydrogen"
 # model = "gemini-3-pro-image"
 # model = "gemini-3.1-flash-image"

@@ -13,6 +13,12 @@
   },
   {
     "apiType": "Google AI Studio",
+    "model": "gemini-helium",
+    "input": 2.7,
+    "output": 13.5
+  },
+  {
+    "apiType": "Google AI Studio",
     "model": "gemini-4-hydrogen",
     "input": 2.7,
     "output": 13.5
@@ -151,6 +157,12 @@
   },
   {
     "apiType": "Vertex AI",
+    "model": "gemini-helium",
+    "input": 2.7,
+    "output": 13.5
+  },
+  {
+    "apiType": "Vertex AI",
     "model": "gemini-4-hydrogen",
     "input": 2.7,
     "output": 13.5
@@ -166,6 +178,12 @@
     "model": "gemini-3.1-flash-image",
     "input": 0.9,
     "output": 108
+  },
+  {
+    "apiType": "Google AI Studio Free Tier",
+    "model": "gemini-helium",
+    "input": 0,
+    "output": 0
   },
   {
     "apiType": "Google AI Studio Free Tier",
